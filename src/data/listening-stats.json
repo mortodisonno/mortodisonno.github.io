@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-21T11:00+01:00",
+  "generated_at": "2026-11-26T12:00+01:00",
   "totals": {
-    "plays": 3882,
-    "hours": 336.4,
-    "artists": 279
+    "plays": 3909,
+    "hours": 338.1,
+    "artists": 282
   },
   "top_tracks": [
     {
@@ -159,12 +159,12 @@
   ],
   "top_artists": [
     {
-      "artist": "Swans",
-      "plays": 176
-    },
-    {
       "artist": "Verdena",
       "plays": 170
+    },
+    {
+      "artist": "Swans",
+      "plays": 169
     },
     {
       "artist": "Wolves in the Throne Room",
@@ -179,16 +179,16 @@
       "plays": 111
     },
     {
+      "artist": "Fontaines D.C.",
+      "plays": 100
+    },
+    {
       "artist": "Darkthrone",
       "plays": 96
     },
     {
       "artist": "Chat Pile",
       "plays": 94
-    },
-    {
-      "artist": "Fontaines D.C.",
-      "plays": 90
     },
     {
       "artist": "The Desert Sessions",
@@ -235,16 +235,16 @@
       "plays": 43
     },
     {
+      "artist": "Behemoth",
+      "plays": 42
+    },
+    {
       "artist": "Cult of Luna",
       "plays": 42
     },
     {
       "artist": "Ulver",
       "plays": 42
-    },
-    {
-      "artist": "Behemoth",
-      "plays": 38
     },
     {
       "artist": "Mount Eerie",
@@ -341,6 +341,11 @@
       "plays": 29
     },
     {
+      "album": "Dopamine Chamber",
+      "artist": "Fontaines D.C.",
+      "plays": 29
+    },
+    {
       "album": "Cool World",
       "artist": "Chat Pile",
       "plays": 28
@@ -351,13 +356,13 @@
       "plays": 28
     },
     {
-      "album": "The Social Network",
-      "artist": "Trent Reznor and Atticus Ross",
-      "plays": 27
-    },
-    {
       "album": "White Light From the Mouth of Infinity",
       "artist": "Swans",
+      "plays": 28
+    },
+    {
+      "album": "The Social Network",
+      "artist": "Trent Reznor and Atticus Ross",
       "plays": 27
     },
     {
@@ -379,11 +384,6 @@
       "album": "Vertikal",
       "artist": "Cult of Luna",
       "plays": 25
-    },
-    {
-      "album": "Hail to the Thief (Collector's Edition)",
-      "artist": "Radiohead",
-      "plays": 24
     }
   ],
   "monthly": [
@@ -393,209 +393,209 @@
     },
     {
       "month": "2026-06",
-      "plays": 579
+      "plays": 574
     },
     {
       "month": "2026-07",
-      "plays": 545
+      "plays": 542
     },
     {
       "month": "2026-08",
-      "plays": 580
+      "plays": 551
     },
     {
       "month": "2026-09",
-      "plays": 618
+      "plays": 595
     },
     {
       "month": "2026-10",
-      "plays": 975
+      "plays": 973
     },
     {
       "month": "2026-11",
-      "plays": 467
+      "plays": 556
     }
   ],
   "recent": [
     {
-      "title": "This Hand",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 11:00:40"
+      "title": "LITTLE SOUL",
+      "artist": "DEPECHE MODE",
+      "album": "SOUNDS OF THE UNIVERSE",
+      "played_at": "2026-11-25 09:21:20"
     },
     {
-      "title": "Dark Noontide",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 10:56:07"
+      "title": "FRAGILE TENSION",
+      "artist": "DEPECHE MODE",
+      "album": "SOUNDS OF THE UNIVERSE",
+      "played_at": "2026-11-25 09:17:50"
     },
     {
-      "title": "On Returning Home",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 10:50:21"
+      "title": "WRONG",
+      "artist": "DEPECHE MODE",
+      "album": "SOUNDS OF THE UNIVERSE",
+      "played_at": "2026-11-25 09:13:41"
     },
     {
-      "title": "Regeneration",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 10:44:49"
+      "title": "HOLE TO FEED",
+      "artist": "DEPECHE MODE",
+      "album": "SOUNDS OF THE UNIVERSE",
+      "played_at": "2026-11-25 09:10:30"
     },
     {
-      "title": "Regeneration",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 10:39:32"
+      "title": "Untitled",
+      "artist": "Rhinocervs",
+      "album": "RH-12",
+      "played_at": "2026-11-24 23:51:21"
     },
     {
-      "title": "Spirits Abandoned",
-      "artist": "Six Organs of Admittance",
-      "album": "Dark Noontide",
-      "played_at": "2026-11-21 10:33:10"
-    },
-    {
-      "title": "Drink To Me Only With Thine Eyes",
-      "artist": "The World of Skin",
-      "album": "Ten Songs for Another World",
-      "played_at": "2026-11-21 00:02:09"
-    },
-    {
-      "title": "Please Remember Me",
-      "artist": "The World of Skin",
-      "album": "Ten Songs for Another World",
-      "played_at": "2026-11-20 23:53:24"
+      "title": "Untitled",
+      "artist": "Rhinocervs",
+      "album": "RH-12",
+      "played_at": "2026-11-24 23:44:02"
     },
     {
       "title": "She Lives!",
       "artist": "Swans",
       "album": "The Great Annihilator",
-      "played_at": "2026-11-20 23:51:10"
+      "played_at": "2026-11-24 19:15:24"
     },
     {
       "title": "I Am The Sun",
       "artist": "Swans",
       "album": "The Great Annihilator",
-      "played_at": "2026-11-20 23:47:46"
+      "played_at": "2026-11-24 19:08:21"
     },
     {
-      "title": "In",
-      "artist": "Swans",
-      "album": "The Great Annihilator",
-      "played_at": "2026-11-20 23:45:18"
+      "title": "Face In The Sand",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 18:31:57"
     },
     {
-      "title": "Weakling",
-      "artist": "Swans",
-      "album": "Filth",
-      "played_at": "2026-11-20 23:40:03"
+      "title": "Paschendale",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 18:24:11"
     },
     {
-      "title": "Stay Home",
-      "artist": "Swans",
-      "album": "Filth",
-      "played_at": "2026-11-20 23:39:02"
+      "title": "New Frontier",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 18:17:36"
     },
     {
-      "title": "Love Of Life (Long)",
-      "artist": "Swans",
-      "album": "WLFTMOI/LOL bonus disc",
-      "played_at": "2026-11-20 23:33:56"
+      "title": "Gates Of Tomorrow",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 18:12:26"
     },
     {
-      "title": "Amnesia (Long)",
-      "artist": "Swans",
-      "album": "WLFTMOI/LOL bonus disc",
-      "played_at": "2026-11-20 23:33:21"
+      "title": "Dance Of Death",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 18:05:11"
     },
     {
-      "title": "A Beginning",
-      "artist": "Current 93",
-      "album": "Thunder Perfect Mind",
-      "played_at": "2026-11-20 23:32:36"
+      "title": "Montsegur",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 17:13:50"
     },
     {
-      "title": "In the Rain",
-      "artist": "Sol Invictus",
-      "album": "In the Rain",
-      "played_at": "2026-11-20 23:28:47"
+      "title": "No More Lies",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 17:07:12"
     },
     {
-      "title": "Down the Years",
-      "artist": "Sol Invictus",
-      "album": "In the Rain",
-      "played_at": "2026-11-20 23:24:24"
+      "title": "Rainmaker",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 17:01:34"
     },
     {
-      "title": "Believe Me",
-      "artist": "Sol Invictus",
-      "album": "In the Rain",
-      "played_at": "2026-11-20 23:20:32"
+      "title": "Wildest Dreams",
+      "artist": "Iron Maiden",
+      "album": "Dance Of Death",
+      "played_at": "2026-11-24 16:57:41"
     },
     {
-      "title": "Stay",
-      "artist": "Sol Invictus",
-      "album": "In the Rain",
-      "played_at": "2026-11-20 23:15:45"
+      "title": "Un telefono che non squilla",
+      "artist": "shizune",
+      "album": "Le Voyageur Imprudent",
+      "played_at": "2026-11-23 20:25:21"
     },
     {
-      "title": "Europa in the Rain I",
-      "artist": "Sol Invictus",
-      "album": "In the Rain",
-      "played_at": "2026-11-20 23:14:38"
+      "title": "Notes of decay",
+      "artist": "shizune",
+      "album": "Le Voyageur Imprudent",
+      "played_at": "2026-11-23 20:22:57"
     },
     {
-      "title": "Ostia (The Death of Pasolini)",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 18:21:12"
+      "title": "Aestheticism",
+      "artist": "shizune",
+      "album": "Le Voyageur Imprudent",
+      "played_at": "2026-11-23 20:21:14"
     },
     {
-      "title": "Babylero",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 18:20:15"
+      "title": "Hearts Unfulfilled, Feelings Unconveyed",
+      "artist": "Thy Solace",
+      "album": "Heritage EP",
+      "played_at": "2026-11-23 20:17:37"
     },
     {
-      "title": "Slur",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 18:16:50"
+      "title": "My Wild Goose Chase",
+      "artist": "Thy Solace",
+      "album": "Heritage EP",
+      "played_at": "2026-11-23 20:13:35"
     },
     {
-      "title": "The Anal Staircase",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 18:12:47"
+      "title": "Eyes That See Too Much Lose The Will To See",
+      "artist": "Thy Solace",
+      "album": "Heritage EP",
+      "played_at": "2026-11-23 20:09:43"
     },
     {
-      "title": "Ostia (The Death of Pasolini)",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 17:59:57"
+      "title": "No Hype",
+      "artist": "Uragano",
+      "album": "LP1",
+      "played_at": "2026-11-23 20:03:35"
     },
     {
-      "title": "Babylero",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 17:59:01"
+      "title": "Djent 2",
+      "artist": "Uragano",
+      "album": "LP1",
+      "played_at": "2026-11-23 20:01:20"
     },
     {
-      "title": "Slur",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 17:55:35"
+      "title": "Djent 1",
+      "artist": "Uragano",
+      "album": "LP1",
+      "played_at": "2026-11-23 19:58:07"
     },
     {
-      "title": "The Anal Staircase",
-      "artist": "Coil",
-      "album": "Horse Rotorvator",
-      "played_at": "2026-11-20 17:51:33"
+      "title": "Lvciferaeon",
+      "artist": "Behemoth",
+      "album": "The Shit Ov God",
+      "played_at": "2026-11-23 19:55:28"
     },
     {
-      "title": "Leucadendron Argenteum",
-      "artist": "Botanist",
-      "album": "VI: Flora",
-      "played_at": "2026-11-20 11:24:55"
+      "title": "Ephemeral Eternity",
+      "artist": "Mayhem",
+      "album": "Liturgy of Death",
+      "played_at": "2026-11-23 18:02:58"
+    },
+    {
+      "title": "Avgvr (the Dread Vvltvre)",
+      "artist": "Behemoth",
+      "album": "The Shit Ov God",
+      "played_at": "2026-11-23 17:55:58"
+    },
+    {
+      "title": "O Venvs, Come!",
+      "artist": "Behemoth",
+      "album": "The Shit Ov God",
+      "played_at": "2026-11-23 17:50:09"
     }
   ]
 }
