@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-26T12:00+01:00",
+  "generated_at": "2026-11-28T14:00+01:00",
   "totals": {
-    "plays": 3909,
-    "hours": 338.1,
-    "artists": 282
+    "plays": 3912,
+    "hours": 338.4,
+    "artists": 283
   },
   "top_tracks": [
     {
@@ -413,10 +413,28 @@
     },
     {
       "month": "2026-11",
-      "plays": 556
+      "plays": 559
     }
   ],
   "recent": [
+    {
+      "title": "Into the Light",
+      "artist": "Siouxsie and the Banshees",
+      "album": "Juju [2006 Remaster]",
+      "played_at": "2026-11-26 12:12:17"
+    },
+    {
+      "title": "Spellbound",
+      "artist": "Siouxsie and the Banshees",
+      "album": "Juju [2006 Remaster]",
+      "played_at": "2026-11-26 12:08:30"
+    },
+    {
+      "title": "The Orb Weavers",
+      "artist": "In Gowan Ring",
+      "album": "Hazel Steps Through a Weathered Home",
+      "played_at": "2026-11-26 12:08:22"
+    },
     {
       "title": "LITTLE SOUL",
       "artist": "DEPECHE MODE",
@@ -578,24 +596,6 @@
       "artist": "Behemoth",
       "album": "The Shit Ov God",
       "played_at": "2026-11-23 19:55:28"
-    },
-    {
-      "title": "Ephemeral Eternity",
-      "artist": "Mayhem",
-      "album": "Liturgy of Death",
-      "played_at": "2026-11-23 18:02:58"
-    },
-    {
-      "title": "Avgvr (the Dread Vvltvre)",
-      "artist": "Behemoth",
-      "album": "The Shit Ov God",
-      "played_at": "2026-11-23 17:55:58"
-    },
-    {
-      "title": "O Venvs, Come!",
-      "artist": "Behemoth",
-      "album": "The Shit Ov God",
-      "played_at": "2026-11-23 17:50:09"
     }
   ]
 }
