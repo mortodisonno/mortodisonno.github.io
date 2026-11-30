@@ -15,6 +15,21 @@ export interface Album {
 
 export const albums: Album[] = [
   {
+    title: 'SPLIT',
+    anno: 2026,
+    tipo: 'EP',
+    etichetta: 'søvn VII split w.tielo',
+    cover: 'sovn/sovn-vii/tielosovnbc.jpg' ,
+    dir: 'sovn/sovn-vii',
+    tracks: [
+      { file: 'A1-krikalev.mp3', title: 'A1 космонавт крикалёв, у нас хорошая новость и плохая новость' },
+      { file: 'B1-the_line.mp3', title: 'B1 - The Line' },
+      { file: 'B2-we_have_lost.mp3', title: 'B2 - We Have Lost' },
+      { file: 'B3-many_wishes.mp3', title: 'B3 - Many Wishes' },
+    ],
+  },
+
+  {
     title: 'the light that bleeds',
     anno: 2026,
     tipo: 'EP',
