@@ -1,16 +1,22 @@
 {
-  "generated_at": "2026-11-28T14:00+01:00",
+  "generated_at": "2026-12-07T15:00+01:00",
   "totals": {
-    "plays": 3912,
-    "hours": 338.4,
-    "artists": 283
+    "plays": 4078,
+    "hours": 354.6,
+    "artists": 287
   },
   "top_tracks": [
     {
       "title": "Blackest Crow",
       "artist": "The Body • BIG • BRAVE",
       "album": "Leaving None but Small Birds",
-      "plays": 16
+      "plays": 17
+    },
+    {
+      "title": "Oh Sinner",
+      "artist": "The Body • BIG • BRAVE",
+      "album": "Leaving None but Small Birds",
+      "plays": 15
     },
     {
       "title": "Little Mouth",
@@ -19,22 +25,34 @@
       "plays": 14
     },
     {
-      "title": "Oh Sinner",
-      "artist": "The Body • BIG • BRAVE",
-      "album": "Leaving None but Small Birds",
-      "plays": 14
-    },
-    {
       "title": "Babes in the Woods",
       "artist": "The Body • BIG • BRAVE",
       "album": "Leaving None but Small Birds",
-      "plays": 11
+      "plays": 12
     },
     {
       "title": "Black Is the Colour",
       "artist": "The Body • BIG • BRAVE",
       "album": "Leaving None but Small Birds",
-      "plays": 11
+      "plays": 12
+    },
+    {
+      "title": "Hard Times",
+      "artist": "The Body • BIG • BRAVE",
+      "album": "Leaving None but Small Birds",
+      "plays": 12
+    },
+    {
+      "title": "Once I Had a Sweetheart",
+      "artist": "The Body • BIG • BRAVE",
+      "album": "Leaving None but Small Birds",
+      "plays": 12
+    },
+    {
+      "title": "Polly Gosford",
+      "artist": "The Body • BIG • BRAVE",
+      "album": "Leaving None but Small Birds",
+      "plays": 12
     },
     {
       "title": "Eden Prison (That Way)",
@@ -43,27 +61,15 @@
       "plays": 11
     },
     {
-      "title": "Hard Times",
-      "artist": "The Body • BIG • BRAVE",
-      "album": "Leaving None but Small Birds",
-      "plays": 11
-    },
-    {
-      "title": "Once I Had a Sweetheart",
-      "artist": "The Body • BIG • BRAVE",
-      "album": "Leaving None but Small Birds",
+      "title": "Insignificant Other",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
       "plays": 11
     },
     {
       "title": "Over fjell og gjennom torner",
       "artist": "Darkthrone",
       "album": "Transilvanian Hunger",
-      "plays": 11
-    },
-    {
-      "title": "Polly Gosford",
-      "artist": "The Body • BIG • BRAVE",
-      "album": "Leaving None but Small Birds",
       "plays": 11
     },
     {
@@ -121,7 +127,7 @@
       "plays": 10
     },
     {
-      "title": "Insignificant Other",
+      "title": "Mono",
       "artist": "Queens of the Stone Age",
       "album": "Perfecth",
       "plays": 10
@@ -130,6 +136,12 @@
       "title": "Slottet i det fjerne",
       "artist": "Darkthrone",
       "album": "Transilvanian Hunger",
+      "plays": 10
+    },
+    {
+      "title": "Where the Goth Girls At?",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
       "plays": 10
     },
     {
@@ -142,18 +154,6 @@
       "title": "I: The Weapon",
       "artist": "Cult of Luna",
       "album": "Vertikal",
-      "plays": 9
-    },
-    {
-      "title": "Mono",
-      "artist": "Queens of the Stone Age",
-      "album": "Perfecth",
-      "plays": 9
-    },
-    {
-      "title": "The Evil Has Landed",
-      "artist": "Queens of the Stone Age",
-      "album": "Villains",
       "plays": 9
     }
   ],
@@ -168,7 +168,11 @@
     },
     {
       "artist": "Wolves in the Throne Room",
-      "plays": 128
+      "plays": 143
+    },
+    {
+      "artist": "Bob Dylan",
+      "plays": 116
     },
     {
       "artist": "Nine Inch Nails",
@@ -180,7 +184,7 @@
     },
     {
       "artist": "Fontaines D.C.",
-      "plays": 100
+      "plays": 110
     },
     {
       "artist": "Darkthrone",
@@ -191,16 +195,16 @@
       "plays": 94
     },
     {
-      "artist": "The Desert Sessions",
-      "plays": 88
-    },
-    {
       "artist": "The Body • BIG • BRAVE",
-      "plays": 85
+      "plays": 92
     },
     {
       "artist": "Queens of the Stone Age",
-      "plays": 80
+      "plays": 89
+    },
+    {
+      "artist": "The Desert Sessions",
+      "plays": 88
     },
     {
       "artist": "Chelsea Wolfe",
@@ -221,10 +225,6 @@
     {
       "artist": "†††",
       "plays": 56
-    },
-    {
-      "artist": "Bob Dylan",
-      "plays": 55
     },
     {
       "artist": "Son Lux",
@@ -251,11 +251,11 @@
       "plays": 38
     },
     {
-      "artist": "Boards of Canada",
-      "plays": 37
+      "artist": "Panopticon",
+      "plays": 38
     },
     {
-      "artist": "The Blood Mountain Black Metal Choir",
+      "artist": "Boards of Canada",
       "plays": 37
     }
   ],
@@ -268,7 +268,7 @@
     {
       "album": "Leaving None but Small Birds",
       "artist": "The Body • BIG • BRAVE",
-      "plays": 85
+      "plays": 92
     },
     {
       "album": "Transilvanian Hunger",
@@ -283,7 +283,7 @@
     {
       "album": "Perfecth",
       "artist": "Queens of the Stone Age",
-      "plays": 63
+      "plays": 72
     },
     {
       "album": "Romance",
@@ -304,6 +304,11 @@
       "album": "Requiem",
       "artist": "Verdena",
       "plays": 43
+    },
+    {
+      "album": "Dopamine Chamber",
+      "artist": "Fontaines D.C.",
+      "plays": 39
     },
     {
       "album": "Collective: Setlist 2017",
@@ -341,11 +346,6 @@
       "plays": 29
     },
     {
-      "album": "Dopamine Chamber",
-      "artist": "Fontaines D.C.",
-      "plays": 29
-    },
-    {
       "album": "Cool World",
       "artist": "Chat Pile",
       "plays": 28
@@ -353,6 +353,11 @@
     {
       "album": "Live at Roadburn 2023",
       "artist": "Chat Pile",
+      "plays": 28
+    },
+    {
+      "album": "The Freewheelin’ Bob Dylan",
+      "artist": "Bob Dylan",
       "plays": 28
     },
     {
@@ -366,6 +371,11 @@
       "plays": 27
     },
     {
+      "album": "Bob Dylan",
+      "artist": "Bob Dylan",
+      "plays": 26
+    },
+    {
       "album": "Night Palace",
       "artist": "Mount Eerie",
       "plays": 26
@@ -373,16 +383,6 @@
     {
       "album": "Celestial Lineage",
       "artist": "Wolves in the Throne Room",
-      "plays": 25
-    },
-    {
-      "album": "Lanterns",
-      "artist": "Son Lux",
-      "plays": 25
-    },
-    {
-      "album": "Vertikal",
-      "artist": "Cult of Luna",
       "plays": 25
     }
   ],
@@ -414,188 +414,192 @@
     {
       "month": "2026-11",
       "plays": 559
+    },
+    {
+      "month": "2026-12",
+      "plays": 166
     }
   ],
   "recent": [
     {
-      "title": "Into the Light",
-      "artist": "Siouxsie and the Banshees",
-      "album": "Juju [2006 Remaster]",
-      "played_at": "2026-11-26 12:12:17"
+      "title": "The Hawthorne Passage",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 13:58:22"
     },
     {
-      "title": "Spellbound",
-      "artist": "Siouxsie and the Banshees",
-      "album": "Juju [2006 Remaster]",
-      "played_at": "2026-11-26 12:08:30"
+      "title": "You Were But A Ghost In My Arms",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 13:49:05"
     },
     {
-      "title": "The Orb Weavers",
-      "artist": "In Gowan Ring",
-      "album": "Hazel Steps Through a Weathered Home",
-      "played_at": "2026-11-26 12:08:22"
+      "title": "The Lodge",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 13:42:45"
     },
     {
-      "title": "LITTLE SOUL",
-      "artist": "DEPECHE MODE",
-      "album": "SOUNDS OF THE UNIVERSE",
-      "played_at": "2026-11-25 09:21:20"
+      "title": "N16 Drift",
+      "artist": "Bliss Signal",
+      "album": "Bliss Signal",
+      "played_at": "2026-12-07 11:51:19"
     },
     {
-      "title": "FRAGILE TENSION",
-      "artist": "DEPECHE MODE",
-      "album": "SOUNDS OF THE UNIVERSE",
-      "played_at": "2026-11-25 09:17:50"
+      "title": "Surge",
+      "artist": "Bliss Signal",
+      "album": "Bliss Signal",
+      "played_at": "2026-12-07 11:47:30"
     },
     {
-      "title": "WRONG",
-      "artist": "DEPECHE MODE",
-      "album": "SOUNDS OF THE UNIVERSE",
-      "played_at": "2026-11-25 09:13:41"
+      "title": "Bliss Signal",
+      "artist": "Bliss Signal",
+      "album": "Bliss Signal",
+      "played_at": "2026-12-07 11:44:09"
     },
     {
-      "title": "HOLE TO FEED",
-      "artist": "DEPECHE MODE",
-      "album": "SOUNDS OF THE UNIVERSE",
-      "played_at": "2026-11-25 09:10:30"
+      "title": "Slow Scan",
+      "artist": "Bliss Signal",
+      "album": "Bliss Signal",
+      "played_at": "2026-12-07 11:41:30"
     },
     {
-      "title": "Untitled",
-      "artist": "Rhinocervs",
-      "album": "RH-12",
-      "played_at": "2026-11-24 23:51:21"
+      "title": "Bliss Signal",
+      "artist": "Bliss Signal",
+      "album": "Bliss Signal",
+      "played_at": "2026-12-07 11:29:49"
     },
     {
-      "title": "Untitled",
-      "artist": "Rhinocervs",
-      "album": "RH-12",
-      "played_at": "2026-11-24 23:44:02"
+      "title": "I Am The Wooden Doors",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 10:27:56"
     },
     {
-      "title": "She Lives!",
-      "artist": "Swans",
-      "album": "The Great Annihilator",
-      "played_at": "2026-11-24 19:15:24"
+      "title": "Odal",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 10:21:00"
     },
     {
-      "title": "I Am The Sun",
-      "artist": "Swans",
-      "album": "The Great Annihilator",
-      "played_at": "2026-11-24 19:08:21"
+      "title": "In The Shadow Of Our Pale Companion",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 10:06:22"
     },
     {
-      "title": "Face In The Sand",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 18:31:57"
+      "title": "A Celebration For The Death Of Man...",
+      "artist": "Agalloch",
+      "album": "The Mantle",
+      "played_at": "2026-12-07 10:01:08"
     },
     {
-      "title": "Paschendale",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 18:24:11"
+      "title": "Run Away From the Mob",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:49:54"
     },
     {
-      "title": "New Frontier",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 18:17:36"
+      "title": "Phantom Limb",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:45:26"
     },
     {
-      "title": "Gates Of Tomorrow",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 18:12:26"
+      "title": "Easy Street",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:41:00"
     },
     {
-      "title": "Dance Of Death",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 18:05:11"
+      "title": "Sunday",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:36:35"
     },
     {
-      "title": "Montsegur",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 17:13:50"
+      "title": "From the Cliff",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:32:37"
     },
     {
-      "title": "No More Lies",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 17:07:12"
+      "title": "Mono",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:29:27"
     },
     {
-      "title": "Rainmaker",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 17:01:34"
+      "title": "Where the Goth Girls At?",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:25:59"
     },
     {
-      "title": "Wildest Dreams",
-      "artist": "Iron Maiden",
-      "album": "Dance Of Death",
-      "played_at": "2026-11-24 16:57:41"
+      "title": "Insignificant Other",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:21:17"
     },
     {
-      "title": "Un telefono che non squilla",
-      "artist": "shizune",
-      "album": "Le Voyageur Imprudent",
-      "played_at": "2026-11-23 20:25:21"
+      "title": "It’s Only Love",
+      "artist": "Queens of the Stone Age",
+      "album": "Perfecth",
+      "played_at": "2026-12-06 22:16:44"
     },
     {
-      "title": "Notes of decay",
-      "artist": "shizune",
-      "album": "Le Voyageur Imprudent",
-      "played_at": "2026-11-23 20:22:57"
+      "title": "Intimate",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:54:08"
     },
     {
-      "title": "Aestheticism",
-      "artist": "shizune",
-      "album": "Le Voyageur Imprudent",
-      "played_at": "2026-11-23 20:21:14"
+      "title": "Japan",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:50:29"
     },
     {
-      "title": "Hearts Unfulfilled, Feelings Unconveyed",
-      "artist": "Thy Solace",
-      "album": "Heritage EP",
-      "played_at": "2026-11-23 20:17:37"
+      "title": "You Miss Me",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:47:02"
     },
     {
-      "title": "My Wild Goose Chase",
-      "artist": "Thy Solace",
-      "album": "Heritage EP",
-      "played_at": "2026-11-23 20:13:35"
+      "title": "Where Is Gone?",
+      "artist": "Fontaines D.C./ROSALÍA",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:42:33"
     },
     {
-      "title": "Eyes That See Too Much Lose The Will To See",
-      "artist": "Thy Solace",
-      "album": "Heritage EP",
-      "played_at": "2026-11-23 20:09:43"
+      "title": "One Man",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:37:24"
     },
     {
-      "title": "No Hype",
-      "artist": "Uragano",
-      "album": "LP1",
-      "played_at": "2026-11-23 20:03:35"
+      "title": "Tongue",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:33:16"
     },
     {
-      "title": "Djent 2",
-      "artist": "Uragano",
-      "album": "LP1",
-      "played_at": "2026-11-23 20:01:20"
+      "title": "Demolition",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:29:56"
     },
     {
-      "title": "Djent 1",
-      "artist": "Uragano",
-      "album": "LP1",
-      "played_at": "2026-11-23 19:58:07"
+      "title": "Happy For You",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:26:20"
     },
     {
-      "title": "Lvciferaeon",
-      "artist": "Behemoth",
-      "album": "The Shit Ov God",
-      "played_at": "2026-11-23 19:55:28"
+      "title": "Mimesis",
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "played_at": "2026-12-06 21:22:28"
     }
   ]
 }
