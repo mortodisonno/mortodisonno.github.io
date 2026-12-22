@@ -80,6 +80,14 @@ ci tengo a precisare: ormai questa è la formazione più longeva dei qotsa, e pe
 volete il rock? il pop? gli arrangiamenti? le melodie? la fine intelligenza compositiva, sempre dentro quel colore scanzonato villain/desertico? schiacciate play, e non preoccupatevi degli earworm: ogni canzone qui ha il potenziale di non uscirvi dalla testa per mesi.  
 https://qotsa.bandcamp.com/album/perfecth
 
+**FONTAINES D.C. - DOPAMINE CHAMBER**
+per quanti anni li ho evitati perchè mi sembrava, sinceramente, solo l'ennesimo vagito insensato di quella macchina nata vecchia chiamata "post-punk revival" che da buon non genz faccio fatica a capire  
+ma da *romance* in poi le cose sono decisamente cambiate, amic*__
+esattamente come per i queens of the stone age, qui ci troviamo di fronte a uno dei dischi pop più intelligenti del millennio  
+hai più di trent'anni e ti senti ancora superiore a certe cose? fila in camera tua ad ascoltare questo disco e trovati un lavoro vero.  
+spettacolari
+https://fontainesdc.bandcamp.com/album/dopamine-chamber
+
 **RADIE PEAT - NO HUMAN TONGUE CAN TELL** 
 mea culpa, mea culpa, mea grandissima culpa, non avevo mai sentito nessuno dei molteplici progetti di questa favolosa musicista irlandese e del suo gruppo di amiche e amici.  
 questo disco ci propone un viaggio nelle sue dimensioni, quella irlandese, quella sperimentale e quella femminile.  
