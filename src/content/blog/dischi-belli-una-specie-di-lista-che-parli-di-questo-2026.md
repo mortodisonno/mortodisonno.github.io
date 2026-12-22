@@ -6,8 +6,8 @@ categories:
 ---
 
 
-*quest'anno voglio fare una cosa ancora diversa, ci sarà qualche riga per ogni disco che, nel bene o nel male, mi ha fatto pensare: ok, di questo ha senso parlarne, quindi non è proprio proprio una lista dei dischi belli del 26, ma insomma, potete sicuramente capire quali sono stati, per alekos, quelli belli e quelli no.
-c'è anche qualche menzione un pò più frettolosa, è stato un anno decisamente ricco, io ho ascoltato tantissima musica e scrivere due righe per tutto sarebbe stato complesso, ma insomma, questo è quello che cè, buon anno amicherie!* 
+*quest'anno (che è il terzo del listone di fine anno di alekos sul blog) voglio fare una cosa ancora diversa, ci sarà qualche riga per ogni disco che, nel bene o nel male, mi ha fatto pensare: ok, di questo ha senso parlarne, quindi non è proprio proprio una lista dei dischi belli del 26, ma insomma, potete sicuramente capire quali sono stati, per alekos, quelli belli e quelli no.
+c'è anche qualche menzione un pò più frettolosa, è stato un anno decisamente ricco, io ho ascoltato tantissima musica e scrivere due righe per tutto sarebbe stato complesso, ma insomma, questo è quello che c'è, buon anno amicherie!* 
 
 
 **PISS - YOU MADE ME / SKIN ON THE LINEN** 
