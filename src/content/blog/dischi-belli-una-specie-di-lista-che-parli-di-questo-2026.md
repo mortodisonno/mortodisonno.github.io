@@ -85,7 +85,7 @@ per quanti anni li ho evitati perchè mi sembrava, sinceramente, solo l'ennesimo
 ma da *romance* in poi le cose sono decisamente cambiate, amic* __
 esattamente come per i queens of the stone age, qui ci troviamo di fronte a uno dei dischi pop più intelligenti del decennio  
 hai più di trent'anni e ti senti ancora superiore a certe cose? fila in camera tua ad ascoltare questo disco e trovati un lavoro vero.  
-spettacolari
+spettacolari  
 https://fontainesdc.bandcamp.com/album/dopamine-chamber
 
 **RADIE PEAT - NO HUMAN TONGUE CAN TELL** 
