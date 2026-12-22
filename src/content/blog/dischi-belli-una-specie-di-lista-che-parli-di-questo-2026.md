@@ -83,7 +83,7 @@ https://qotsa.bandcamp.com/album/perfecth
 **FONTAINES D.C. - DOPAMINE CHAMBER**
 per quanti anni li ho evitati perchè mi sembrava, sinceramente, solo l'ennesimo vagito insensato di quella macchina nata vecchia chiamata "post-punk revival" che da buon non genz faccio fatica a capire  
 ma da *romance* in poi le cose sono decisamente cambiate, amic*__
-esattamente come per i queens of the stone age, qui ci troviamo di fronte a uno dei dischi pop più intelligenti del millennio  
+esattamente come per i queens of the stone age, qui ci troviamo di fronte a uno dei dischi pop più intelligenti del decennio  
 hai più di trent'anni e ti senti ancora superiore a certe cose? fila in camera tua ad ascoltare questo disco e trovati un lavoro vero.  
 spettacolari
 https://fontainesdc.bandcamp.com/album/dopamine-chamber
