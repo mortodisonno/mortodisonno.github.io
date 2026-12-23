@@ -82,7 +82,7 @@ https://qotsa.bandcamp.com/album/perfecth
 
 **FONTAINES D.C. - DOPAMINE CHAMBER**
 per quanti anni li ho evitati perchè mi sembrava, sinceramente, solo l'ennesimo vagito insensato di quella macchina nata vecchia chiamata "post-punk revival" che da buon non-gen-z faccio fatica a capire?   
-ma da *romance* in poi le cose sono decisamente cambiate, amic* __
+ma da *romance* in poi le cose sono decisamente cambiate, amic    
 esattamente come per i queens of the stone age, qui ci troviamo di fronte a uno dei dischi pop più intelligenti del decennio  
 hai più di trent'anni e ti senti ancora superiore a certe cose? fila in camera tua ad ascoltare questo disco e trovati un lavoro vero.  
 spettacolari  
@@ -129,11 +129,13 @@ https://arca1000000.bandcamp.com/album/xxxxx
 
 ----------
 
+  
+  
 **BOARDS OF CANADA - INFERNO**
 tanto si è detto, tanto si è fatto, io l'ho ascoltato una volta e me lo son dimenticato, che ci posso fare?
 
 **NEUROSIS - BURNING WORLD**
-raga non odiatemi, ma, senza aver toccato la totale e abissale mancanza totale di attenzione che mi ha causato inferno, posso dire di aver provato ad ascoltare questo disco per mesi, vedo che è fatto bene, vedo che suona bene, ma non mi entusiasma come invece sta facendo con la buona parte di voi.
+raga non odiatemi, ma, senza aver toccato la totale e abissale mancanza di attenzione che mi ha causato inferno, posso dire di aver provato ad ascoltare questo disco per mesi, vedo che è fatto bene, vedo che suona bene, ma non mi entusiasma come invece sta facendo con la buona parte di voi.
 il mondo è bello pkkè è avariatoh!
 
 **CHELSEA WOLFE - THE DARK**
@@ -154,5 +156,4 @@ con grande attesa per le prossime mosse, sapendo che sarai più ispirato, ti vog
 -THE BODY & CEL GENESIS - WHOLE WIDE WORLD  
 -BIG|BRAVE - IN GRIEF OR IN HOPE   
 -SAIDAN - FANGDRILLER   
--THE BODY & CEL GENESIS  - WHOLE WIDE WORLD  
 -CULT OF LUNA - IN THE SHADOW OF YOUR SHADOW  
